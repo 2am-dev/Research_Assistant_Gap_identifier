@@ -1,0 +1,19 @@
+research_agent/
+├── main.py
+├── config.py
+├── agents/
+│   ├── __init__.py
+│   ├── planner.py
+│   ├── retriever.py
+│   ├── critic.py
+│   └── synthesizer.py
+├── tools/
+│   ├── __init__.py
+│   ├── search.py
+│   ├── scraper.py
+│   └── vector_store.py
+├── utils/
+│   ├── prompts.py
+│   └── helpers.py
+├── outputs/
+└── requirements.txt
